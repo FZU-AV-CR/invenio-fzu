@@ -4185,7 +4185,7 @@ wheels = [
 
 [[package]]
 name = "oarepo-runtime"
-version = "8.0.0"
+version = "7.12.0"
 source = { registry = "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/simple" }
 dependencies = [
     { name = "invenio-app" },
@@ -4197,9 +4197,9 @@ dependencies = [
     { name = "setuptools" },
     { name = "signposting" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9a/0a/c4e5cfa4dbe7e596a0d0fa1ef49f449d607080dc1ce4a431f420794e3ac4/oarepo_runtime-8.0.0.tar.gz", hash = "sha256:1d95d1e1a059f3464f04edafff2a59217f57d4f51189cbf916e5db83f0c28b86", size = 66127, upload-time = "2026-11-16T08:34:12.139Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4e/fc/6495c5164bee2680e4ebba8380cb377845032446c58c66d62bebb917b04f/oarepo_runtime-7.12.0.tar.gz", hash = "sha256:a489ad51f7740ec56db65239a75320efd6cc683ae329932e78e63d9e2892afe3", size = 64349, upload-time = "2026-10-15T17:44:48.17Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/27/d5/95e74edce8714c59fd0e846644ac8e94cfa9b5f1497ef991e8c8c1e70c25/oarepo_runtime-8.0.0-py3-none-any.whl", hash = "sha256:db16b0aecbc3b67452c0b9c84c28012ab6b3e7494993fb5053ed7d156a3da219", size = 89440, upload-time = "2026-11-16T08:34:10.899Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/c8/61626971132b521b2faab08b29cf7c67f895b3ffb1bc4d02af88a7571084/oarepo_runtime-7.12.0-py3-none-any.whl", hash = "sha256:a8dc0281faa359edadf553bb5c6a68f0e2dd8ecc72e85e94cf911c7910d881f6", size = 87142, upload-time = "2026-10-15T17:44:46.724Z" },
 ]
 
 [[package]]
